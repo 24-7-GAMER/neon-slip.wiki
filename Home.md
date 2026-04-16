@@ -167,5 +167,9 @@ That depends on the development roadmap and future updates.
 
 ## Credits
 
+# Creator's Note:
+
+### Hey! I'm Ali, the creator of Neon Slip. I originally had the idea of making Neon Slip after a day at school, where I had tried to play a game on the school computers at lunch, but had found that they were all blocked. I left, frustrated, but I never back down. I decided that if they would block stuff, I would make a game myself! So I had the first prototype for Neon Slip after some months (you can find it in GitHub). Then I only continued, never thinking it would get this big! Thank you if you're here.
+
 **Creator:** 24-7-GAMER
 
